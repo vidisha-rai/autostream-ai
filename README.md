@@ -1,11 +1,11 @@
-# 🤖 AutoStream AI Sales Assistant
+# AutoStream AI Sales Assistant
 
 This project is a conversational chatbot built to simulate how a SaaS product might interact with potential users.
 It answers questions about pricing, understands user intent, and guides interested users through a simple lead capture flow.
 
 ---
 
-## 🚀 What it does
+## What it does
 
 * Greets users and responds conversationally
 * Answers questions about plans and features
